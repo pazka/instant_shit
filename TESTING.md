@@ -140,3 +140,6 @@ column layout); and the full-page phone shots end the gradient at 900 px (`backg
   the hosh-deploy migration (`PORT` and `DATA_DIR` from env, defaults 80 and `/data` = legacy compose).
 - `.gitignore` had `.idea` and `data/` merged on one line (`.ideadata/`), so neither was ignored; fixed.
   `.dockerignore` added so a local `data/` (pastes) or tests never end up in the image.
+- `build.cmd` (built and pushed `pazka/instantshit:latest` to Docker Hub, which nothing pulls since the move to
+  `ghcr.io`) removed on 2026-12-01; `npm test` now runs `test/server.test.js` and `test/log.test.js` (it used to
+  print "no test specified" and fail).
